@@ -1,6 +1,6 @@
 # Components
 To build the circuit you will need the following:
-* 1x Arduion
+* 1x Arduino
 * 1x breadboard
 * 2x Touch Sensors
 * 1x Ultrasonic Sensor
