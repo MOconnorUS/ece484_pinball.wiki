@@ -13,6 +13,10 @@ To build the circuit you will need the following:
 * small hook * 6
   
 # The Design
+We are using servo motor to control moving obstacles. It contains stationary, linear motion, and rotational motion obstacles.
+
+![image](https://github.com/LUUUUKER/ECE484_Pinball_Machine/assets/92650444/b1a2ec30-778b-4e01-af28-06885459b43e)
+
 > ## Arduino Connection
 ![image](https://github.com/LUUUUKER/ECE484_Pinball_Machine/assets/92650444/935f0ce4-cbd8-41e9-a41d-325532c64d8f)
 
