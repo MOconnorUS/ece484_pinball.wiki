@@ -6,6 +6,6 @@ The 4 systems are as follows:
 * [Obstacles](https://github.com/MOconnorUS/ece484_pinball/wiki/Obstacles)
 * [Scoring](https://github.com/MOconnorUS/ece484_pinball/wiki/Scoring)
 * [Flippers](https://github.com/MOconnorUS/ece484_pinball/wiki/Flippers)
-* [Timing](https://github.com/MOconnorUS/ece484_pinball/wiki/Timing)
+* [Timer](https://github.com/MOconnorUS/ece484_pinball/wiki/Timer)
 
 Schematics for each system will be provided along with the description, please enjoy!
